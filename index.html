@@ -1,0 +1,2018 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ShopMax - Premium eCommerce HTML Template">
+    <meta name="author" content="Dawood">
+    <title>ShopMax - Fashion Store</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/utilities.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+    <!-- Skip Link -->
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <!-- Top Bar -->
+    <div class="top-bar d-none d-lg-block">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="top-bar-left">
+                    <a href="tel:+1234567890" class="top-bar-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                            </path>
+                        </svg>
+                        +1 (234) 567-890
+                    </a>
+                    <span class="top-bar-divider"></span>
+                    <a href="mailto:support@shopmax.com" class="top-bar-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                            </path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        support@shopmax.com
+                    </a>
+                </div>
+                <div class="top-bar-right">
+                    <div class="top-bar-dropdown">
+                        <span class="top-bar-dropdown-toggle">
+                            English
+                            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </span>
+                        <div class="top-bar-dropdown-menu">
+                            <a href="#" class="top-bar-dropdown-item">English</a>
+                            <a href="#" class="top-bar-dropdown-item">Spanish</a>
+                            <a href="#" class="top-bar-dropdown-item">French</a>
+                            <a href="#" class="top-bar-dropdown-item">German</a>
+                        </div>
+                    </div>
+                    <span class="top-bar-divider"></span>
+                    <div class="top-bar-dropdown">
+                        <span class="top-bar-dropdown-toggle">
+                            USD
+                            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </span>
+                        <div class="top-bar-dropdown-menu">
+                            <a href="#" class="top-bar-dropdown-item">USD</a>
+                            <a href="#" class="top-bar-dropdown-item">EUR</a>
+                            <a href="#" class="top-bar-dropdown-item">GBP</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-main">
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-menu-toggle d-lg-none" aria-label="Toggle menu">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+
+                <!-- Logo -->
+                <a href="index.html" class="logo">
+                    <span class="logo-text">Shop<span>Max</span></span>
+                </a>
+
+                <!-- Search -->
+                <div class="header-search d-none d-lg-block">
+                    <form class="search-form">
+                        <input type="text" class="form-control search-input" placeholder="Search for products...">
+                        <button type="submit" class="search-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Header Actions -->
+                <div class="header-actions">
+                    <button class="header-action-btn d-lg-none" id="mobileSearchBtn" aria-label="Search">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                    </button>
+
+                    <!-- Mobile Search Bar -->
+                    <div class="mobile-search-bar" id="mobileSearchBar">
+                        <form class="mobile-search-form">
+                            <input type="text" placeholder="Search products...">
+                            <button type="submit"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                                </svg></button>
+                        </form>
+                        <button class="mobile-search-close" id="mobileSearchClose"><svg
+                                xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="18" y1="6" x2="6" y2="18"></line>
+                                <line x1="6" y1="6" x2="18" y2="18"></line>
+                            </svg></button>
+                    </div>
+
+                    <div class="user-dropdown d-none d-lg-block">
+                        <button class="user-dropdown-toggle">
+                            <div class="user-avatar">
+                                <img loading="lazy" src="assets/images/img_16.webp" alt="User">
+                            </div>
+                            <div class="user-info d-none d-xl-block">
+                                <span class="user-name">Account</span>
+                                <span class="user-role">Login / Register</span>
+                            </div>
+                        </button>
+                    </div>
+
+                    <button class="header-action-btn" aria-label="Wishlist" data-offcanvas="wishlistOffcanvas">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                            </path>
+                        </svg>
+                        <span class="badge wishlist-count" style="display: none;">0</span>
+                    </button>
+
+                    <button class="header-action-btn" aria-label="Cart" data-offcanvas="cartOffcanvas">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                        <span class="badge cart-count" style="display: none;">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="nav-wrapper d-none d-lg-block">
+        <div class="container">
+            <div class="d-flex align-items-center justify-content-between">
+                <!-- Categories Button -->
+                <button class="categories-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                    All Categories
+                </button>
+
+                <!-- Main Menu -->
+                <ul class="nav-menu">
+                    <li class="nav-item has-dropdown">
+                        <a href="#" class="nav-link">
+                            Home
+                            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </a>
+                        <div class="dropdown-menu-nav">
+                            <a href="index.html">Home v1</a>
+                            <a href="index-2.html">Home v2</a>
+                            <a href="index-3.html">Home v3</a>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a href="shop.html" class="nav-link">Shop</a>
+                    </li>
+                    <li class="nav-item has-mega-menu">
+                        <a href="shop.html" class="nav-link">
+                            Products
+                            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </a>
+                        <div class="mega-menu">
+                            <div class="mega-menu-grid">
+                                <div class="mega-menu-column">
+                                    <h4>Clothing</h4>
+                                    <ul class="mega-menu-list">
+                                        <li><a href="#">Dresses</a></li>
+                                        <li><a href="#">Tops & Blouses</a></li>
+                                        <li><a href="#">Pants & Trousers</a></li>
+                                        <li><a href="#">Skirts</a></li>
+                                        <li><a href="#">Jackets & Coats</a></li>
+                                        <li><a href="#">Sweaters</a></li>
+                                    </ul>
+                                </div>
+                                <div class="mega-menu-column">
+                                    <h4>Footwear</h4>
+                                    <ul class="mega-menu-list">
+                                        <li><a href="#">Heels</a></li>
+                                        <li><a href="#">Flats</a></li>
+                                        <li><a href="#">Sneakers</a></li>
+                                        <li><a href="#">Boots</a></li>
+                                        <li><a href="#">Sandals</a></li>
+                                        <li><a href="#">Slippers</a></li>
+                                    </ul>
+                                </div>
+                                <div class="mega-menu-column">
+                                    <h4>Accessories</h4>
+                                    <ul class="mega-menu-list">
+                                        <li><a href="#">Bags</a></li>
+                                        <li><a href="#">Jewelry</a></li>
+                                        <li><a href="#">Watches</a></li>
+                                        <li><a href="#">Sunglasses</a></li>
+                                        <li><a href="#">Hats</a></li>
+                                        <li><a href="#">Scarves</a></li>
+                                    </ul>
+                                </div>
+                                <div class="mega-menu-column">
+                                    <h4>Sale</h4>
+                                    <ul class="mega-menu-list">
+                                        <li><a href="#">New Arrivals</a></li>
+                                        <li><a href="#">Best Sellers</a></li>
+                                        <li><a href="#">Clearance</a></li>
+                                        <li><a href="#">Limited Offers</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item has-dropdown">
+                        <a href="#" class="nav-link">
+                            Pages
+                            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </a>
+                        <div class="dropdown-menu-nav">
+                            <a href="about.html">About Us</a>
+                            <a href="contact.html">Contact Us</a>
+                            <a href="faq.html">FAQ</a>
+                            <a href="login.html">Login</a>
+                            <a href="register.html">Register</a>
+                            <a href="404.html">404 Page</a>
+                            <a href="coming-soon.html">Coming Soon</a>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a href="blog-grid.html" class="nav-link">Blog</a>
+                    </li>
+                </ul>
+
+                <!-- Header Extra -->
+                <div class="d-flex align-items-center gap-3">
+                    <a href="contact.html" class="btn btn-primary">Get 50% Off</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Slider -->
+        <section class="hero-slider">
+            <div class="swiper">
+                <div class="swiper-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="swiper-slide">
+                        <div class="hero-slide">
+                            <div class="hero-slide-image">
+                                <img loading="lazy" src="assets/images/img_13.webp" alt="New Season Collection">
+                            </div>
+                            <div class="hero-slide-overlay"></div>
+                            <div class="container">
+                                <div class="hero-slide-content">
+                                    <span class="hero-subtitle">New Season Collection</span>
+                                    <h1 class="hero-title">Discover Your Style</h1>
+                                    <p class="hero-description">Explore the latest trends in fashion with our exclusive
+                                        collection. Quality meets style.</p>
+                                    <div class="hero-buttons">
+                                        <a href="shop.html" class="btn btn-primary btn-lg">Shop Now</a>
+                                        <a href="shop.html" class="btn btn-outline-primary btn-lg">View Collection</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="swiper-slide">
+                        <div class="hero-slide">
+                            <div class="hero-slide-image">
+                                <img loading="lazy" src="assets/images/img_14.webp" alt="Summer Sale">
+                            </div>
+                            <div class="hero-slide-overlay"></div>
+                            <div class="container">
+                                <div class="hero-slide-content">
+                                    <span class="hero-subtitle">Summer Sale</span>
+                                    <h1 class="hero-title">Up To 70% Off</h1>
+                                    <p class="hero-description">Don't miss out on our biggest sale of the season.
+                                        Limited time only!</p>
+                                    <div class="hero-buttons">
+                                        <a href="shop.html" class="btn btn-primary btn-lg">Shop Sale</a>
+                                        <a href="shop.html" class="btn btn-outline-primary btn-lg">Browse Deals</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="swiper-slide">
+                        <div class="hero-slide">
+                            <div class="hero-slide-image">
+                                <img loading="lazy" src="assets/images/img_15.webp" alt="Premium Quality">
+                            </div>
+                            <div class="hero-slide-overlay"></div>
+                            <div class="container">
+                                <div class="hero-slide-content">
+                                    <span class="hero-subtitle">Premium Collection</span>
+                                    <h1 class="hero-title">Elegant & Timeless</h1>
+                                    <p class="hero-description">Discover our curated selection of premium fashion
+                                        pieces.</p>
+                                    <div class="hero-buttons">
+                                        <a href="shop.html" class="btn btn-primary btn-lg">Explore Now</a>
+                                        <a href="shop.html" class="btn btn-outline-primary btn-lg">Learn More</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+            </div>
+        </section>
+
+        <!-- Featured Categories -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Shop By</span>
+                    <h2 class="section-title">Featured Categories</h2>
+                    <p class="section-description">Browse our most popular categories and find exactly what you're
+                        looking for.</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-6 col-lg-4">
+                        <a href="shop.html" class="category-card">
+                            <div class="category-card-image">
+                                <img loading="lazy" src="assets/images/img_18.webp" alt="Women Fashion">
+                            </div>
+                            <div class="category-card-content">
+                                <h3 class="category-card-title">Women Fashion</h3>
+                                <span class="category-card-count">125 Products</span>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-6 col-lg-4">
+                        <a href="shop.html" class="category-card">
+                            <div class="category-card-image">
+                                <img loading="lazy" src="assets/images/img_26.webp" alt="Men Fashion">
+                            </div>
+                            <div class="category-card-content">
+                                <h3 class="category-card-title">Men Fashion</h3>
+                                <span class="category-card-count">98 Products</span>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-6 col-lg-4">
+                        <a href="shop.html" class="category-card">
+                            <div class="category-card-image">
+                                <img loading="lazy" src="assets/images/img_21.webp" alt="Footwear">
+                            </div>
+                            <div class="category-card-content">
+                                <h3 class="category-card-title">Footwear</h3>
+                                <span class="category-card-count">76 Products</span>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-6 col-lg-4">
+                        <a href="shop.html" class="category-card">
+                            <div class="category-card-image">
+                                <img loading="lazy" src="assets/images/img_25.webp" alt="Accessories">
+                            </div>
+                            <div class="category-card-content">
+                                <h3 class="category-card-title">Accessories</h3>
+                                <span class="category-card-count">54 Products</span>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-6 col-lg-4">
+                        <a href="shop.html" class="category-card">
+                            <div class="category-card-image">
+                                <img loading="lazy" src="assets/images/img_24.webp" alt="Bags">
+                            </div>
+                            <div class="category-card-content">
+                                <h3 class="category-card-title">Bags</h3>
+                                <span class="category-card-count">42 Products</span>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-6 col-lg-4">
+                        <a href="shop.html" class="category-card">
+                            <div class="category-card-image">
+                                <img loading="lazy" src="assets/images/img_35.webp" alt="Watches">
+                            </div>
+                            <div class="category-card-content">
+                                <h3 class="category-card-title">Watches</h3>
+                                <span class="category-card-count">28 Products</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trending Products -->
+        <section class="section bg-secondary">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Popular Items</span>
+                    <h2 class="section-title">Trending Products</h2>
+                    <p class="section-description">Check out our most popular products this season.</p>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Product Card 1 -->
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="product-card">
+                            <div class="product-card-image">
+                                <img loading="lazy" class="primary-image" src="assets/images/img_4.webp"
+                                    alt="Elegant Blouse">
+                                <img loading="lazy" class="hover-image" src="assets/images/img_4.webp"
+                                    alt="Elegant Blouse">
+                                <div class="product-badges">
+                                    <span class="badge badge-new">New</span>
+                                </div>
+                                <div class="product-actions">
+                                    <button class="product-action-btn" aria-label="Quick view" data-quick-view="1">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                            <circle cx="12" cy="12" r="3"></circle>
+                                        </svg>
+                                    </button>
+                                    <button class="product-action-btn" aria-label="Add to wishlist"
+                                        data-add-to-wishlist="1">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                            </path>
+                                        </svg>
+                                    </button>
+                                </div>
+                                <div class="product-add-cart">
+                                    <button class="btn btn-primary" data-add-to-cart="1">Add to Cart</button>
+                                </div>
+                            </div>
+                            <div class="product-card-content">
+                                <span class="product-category">Clothing</span>
+                                <h3 class="product-title"><a href="product.html">Elegant Blouse</a></h3>
+                                <div class="product-rating">
+                                    <span class="stars">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor" class="empty">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                    </span>
+                                    <span class="rating-count">(5)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$49.99</span>
+                                    <span class="old-price">$69.99</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 2 -->
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="product-card">
+                            <div class="product-card-image">
+                                <img loading="lazy" class="primary-image" src="assets/images/img_8.webp"
+                                    alt="Classic Sneakers">
+                                <img loading="lazy" class="hover-image" src="assets/images/img_8.webp"
+                                    alt="Classic Sneakers">
+                                <div class="product-badges">
+                                    <span class="badge badge-sale">-30%</span>
+                                </div>
+                                <div class="product-actions">
+                                    <button class="product-action-btn" aria-label="Quick view" data-quick-view="2">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                            <circle cx="12" cy="12" r="3"></circle>
+                                        </svg>
+                                    </button>
+                                    <button class="product-action-btn" aria-label="Add to wishlist"
+                                        data-add-to-wishlist="2">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                            </path>
+                                        </svg>
+                                    </button>
+                                </div>
+                                <div class="product-add-cart">
+                                    <button class="btn btn-primary" data-add-to-cart="2">Add to Cart</button>
+                                </div>
+                            </div>
+                            <div class="product-card-content">
+                                <span class="product-category">Footwear</span>
+                                <h3 class="product-title"><a href="product.html">Classic Sneakers</a></h3>
+                                <div class="product-rating">
+                                    <span class="stars">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor" class="empty">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                    </span>
+                                    <span class="rating-count">(12)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$79.99</span>
+                                    <span class="old-price">$119.99</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 3 -->
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="product-card">
+                            <div class="product-card-image">
+                                <img loading="lazy" class="primary-image" src="assets/images/img_24.webp"
+                                    alt="Designer Bag">
+                                <img loading="lazy" class="hover-image" src="assets/images/img_24.webp"
+                                    alt="Designer Bag">
+                                <div class="product-badges">
+                                    <span class="badge badge-hot">Hot</span>
+                                </div>
+                                <div class="product-actions">
+                                    <button class="product-action-btn" aria-label="Quick view" data-quick-view="3">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                            <circle cx="12" cy="12" r="3"></circle>
+                                        </svg>
+                                    </button>
+                                    <button class="product-action-btn" aria-label="Add to wishlist"
+                                        data-add-to-wishlist="3">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                            </path>
+                                        </svg>
+                                    </button>
+                                </div>
+                                <div class="product-add-cart">
+                                    <button class="btn btn-primary" data-add-to-cart="3">Add to Cart</button>
+                                </div>
+                            </div>
+                            <div class="product-card-content">
+                                <span class="product-category">Bags</span>
+                                <h3 class="product-title"><a href="product.html">Designer Bag</a></h3>
+                                <div class="product-rating">
+                                    <span class="stars">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                    </span>
+                                    <span class="rating-count">(8)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$149.99</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 4 -->
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="product-card">
+                            <div class="product-card-image">
+                                <img loading="lazy" class="primary-image" src="assets/images/img_35.webp"
+                                    alt="Smart Watch">
+                                <img loading="lazy" class="hover-image" src="assets/images/img_35.webp"
+                                    alt="Smart Watch">
+                                <div class="product-actions">
+                                    <button class="product-action-btn" aria-label="Quick view" data-quick-view="4">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                            <circle cx="12" cy="12" r="3"></circle>
+                                        </svg>
+                                    </button>
+                                    <button class="product-action-btn" aria-label="Add to wishlist"
+                                        data-add-to-wishlist="4">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                            </path>
+                                        </svg>
+                                    </button>
+                                </div>
+                                <div class="product-add-cart">
+                                    <button class="btn btn-primary" data-add-to-cart="4">Add to Cart</button>
+                                </div>
+                            </div>
+                            <div class="product-card-content">
+                                <span class="product-category">Watches</span>
+                                <h3 class="product-title"><a href="product.html">Smart Watch</a></h3>
+                                <div class="product-rating">
+                                    <span class="stars">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor" class="empty">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                    </span>
+                                    <span class="rating-count">(15)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$299.99</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 5 -->
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="product-card">
+                            <div class="product-card-image">
+                                <img loading="lazy" class="primary-image" src="assets/images/img_7.webp"
+                                    alt="Leather Belt">
+                                <img loading="lazy" class="hover-image" src="assets/images/img_7.webp"
+                                    alt="Leather Belt">
+                                <div class="product-badges">
+                                    <span class="badge badge-new">New</span>
+                                </div>
+                                <div class="product-actions">
+                                    <button class="product-action-btn" aria-label="Quick view" data-quick-view="5">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                            <circle cx="12" cy="12" r="3"></circle>
+                                        </svg>
+                                    </button>
+                                    <button class="product-action-btn" aria-label="Add to wishlist"
+                                        data-add-to-wishlist="5">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                            </path>
+                                        </svg>
+                                    </button>
+                                </div>
+                                <div class="product-add-cart">
+                                    <button class="btn btn-primary" data-add-to-cart="5">Add to Cart</button>
+                                </div>
+                            </div>
+                            <div class="product-card-content">
+                                <span class="product-category">Accessories</span>
+                                <h3 class="product-title"><a href="product.html">Leather Belt</a></h3>
+                                <div class="product-rating">
+                                    <span class="stars">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor" class="empty">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                    </span>
+                                    <span class="rating-count">(3)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$34.99</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 6 -->
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="product-card">
+                            <div class="product-card-image">
+                                <img loading="lazy" class="primary-image" src="assets/images/img_9.webp"
+                                    alt="Sunglasses">
+                                <img loading="lazy" class="hover-image" src="assets/images/img_9.webp" alt="Sunglasses">
+                                <div class="product-badges">
+                                    <span class="badge badge-sale">-20%</span>
+                                </div>
+                                <div class="product-actions">
+                                    <button class="product-action-btn" aria-label="Quick view" data-quick-view="6">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                            <circle cx="12" cy="12" r="3"></circle>
+                                        </svg>
+                                    </button>
+                                    <button class="product-action-btn" aria-label="Add to wishlist"
+                                        data-add-to-wishlist="6">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                            </path>
+                                        </svg>
+                                    </button>
+                                </div>
+                                <div class="product-add-cart">
+                                    <button class="btn btn-primary" data-add-to-cart="6">Add to Cart</button>
+                                </div>
+                            </div>
+                            <div class="product-card-content">
+                                <span class="product-category">Accessories</span>
+                                <h3 class="product-title"><a href="product.html">Sunglasses</a></h3>
+                                <div class="product-rating">
+                                    <span class="stars">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor" class="empty">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                    </span>
+                                    <span class="rating-count">(20)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$59.99</span>
+                                    <span class="old-price">$74.99</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 7 -->
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="product-card">
+                            <div class="product-card-image">
+                                <img loading="lazy" class="primary-image" src="assets/images/img_22.webp"
+                                    alt="Denim Jacket">
+                                <img loading="lazy" class="hover-image" src="assets/images/img_22.webp"
+                                    alt="Denim Jacket">
+                                <div class="product-actions">
+                                    <button class="product-action-btn" aria-label="Quick view" data-quick-view="7">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                            <circle cx="12" cy="12" r="3"></circle>
+                                        </svg>
+                                    </button>
+                                    <button class="product-action-btn" aria-label="Add to wishlist"
+                                        data-add-to-wishlist="7">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                            </path>
+                                        </svg>
+                                    </button>
+                                </div>
+                                <div class="product-add-cart">
+                                    <button class="btn btn-primary" data-add-to-cart="7">Add to Cart</button>
+                                </div>
+                            </div>
+                            <div class="product-card-content">
+                                <span class="product-category">Clothing</span>
+                                <h3 class="product-title"><a href="product.html">Denim Jacket</a></h3>
+                                <div class="product-rating">
+                                    <span class="stars">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                    </span>
+                                    <span class="rating-count">(7)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$89.99</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 8 -->
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="product-card">
+                            <div class="product-card-image">
+                                <img loading="lazy" class="primary-image" src="assets/images/img_11.webp"
+                                    alt="Running Shoes">
+                                <img loading="lazy" class="hover-image" src="assets/images/img_11.webp"
+                                    alt="Running Shoes">
+                                <div class="product-badges">
+                                    <span class="badge badge-hot">Hot</span>
+                                </div>
+                                <div class="product-actions">
+                                    <button class="product-action-btn" aria-label="Quick view" data-quick-view="8">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                            <circle cx="12" cy="12" r="3"></circle>
+                                        </svg>
+                                    </button>
+                                    <button class="product-action-btn" aria-label="Add to wishlist"
+                                        data-add-to-wishlist="8">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                            </path>
+                                        </svg>
+                                    </button>
+                                </div>
+                                <div class="product-add-cart">
+                                    <button class="btn btn-primary" data-add-to-cart="8">Add to Cart</button>
+                                </div>
+                            </div>
+                            <div class="product-card-content">
+                                <span class="product-category">Footwear</span>
+                                <h3 class="product-title"><a href="product.html">Running Shoes</a></h3>
+                                <div class="product-rating">
+                                    <span class="stars">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="currentColor" class="empty">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                    </span>
+                                    <span class="rating-count">(11)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$129.99</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-5">
+                    <a href="shop.html" class="btn btn-outline-primary btn-lg">View All Products</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Banner Section -->
+        <section class="section">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <a href="shop.html" class="banner-card">
+                            <div class="banner-card-image">
+                                <img loading="lazy" src="assets/images/img_22.webp" alt="Summer Collection">
+                            </div>
+                            <div class="banner-card-content">
+                                <span class="banner-card-subtitle">New Arrivals</span>
+                                <h3 class="banner-card-title">Summer Collection</h3>
+                                <span class="banner-card-text">Up to 40% off</span>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-md-6">
+                        <a href="shop.html" class="banner-card">
+                            <div class="banner-card-image">
+                                <img loading="lazy" src="assets/images/img_27.webp" alt="Winter Sale">
+                            </div>
+                            <div class="banner-card-content">
+                                <span class="banner-card-subtitle">Limited Time</span>
+                                <h3 class="banner-card-title">Winter Sale</h3>
+                                <span class="banner-card-text">Up to 60% off</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Deal of the Day -->
+        <section class="deal-section">
+            <div class="container">
+                <div class="deal-card">
+                    <div class="deal-card-image d-none d-md-block">
+                        <img loading="lazy" src="assets/images/img_33.webp" alt="Deal of the Day">
+                    </div>
+                    <div class="deal-card-content">
+                        <span class="deal-badge">Deal of the Day</span>
+                        <h2 class="deal-title">Premium Leather Jacket</h2>
+                        <p class="deal-description">Get this exclusive leather jacket at an unbeatable price. Limited
+                            stock available!</p>
+
+                        <div class="countdown" data-end="2026-03-01T00:00:00">
+                            <div class="countdown-item">
+                                <span class="countdown-number" data-days>00</span>
+                                <span class="countdown-label">Days</span>
+                            </div>
+                            <div class="countdown-item">
+                                <span class="countdown-number" data-hours>00</span>
+                                <span class="countdown-label">Hours</span>
+                            </div>
+                            <div class="countdown-item">
+                                <span class="countdown-number" data-minutes>00</span>
+                                <span class="countdown-label">Mins</span>
+                            </div>
+                            <div class="countdown-item">
+                                <span class="countdown-number" data-seconds>00</span>
+                                <span class="countdown-label">Secs</span>
+                            </div>
+                        </div>
+
+                        <div class="price mb-4">
+                            <span class="current-price" style="font-size: 2rem;">$149.99</span>
+                            <span class="old-price" style="font-size: 1.25rem;">$299.99</span>
+                        </div>
+
+                        <a href="product.html" class="btn btn-primary btn-lg">Shop Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Best Sellers -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Top Rated</span>
+                    <h2 class="section-title">Best Sellers</h2>
+                    <p class="section-description">Our most popular products that customers love.</p>
+                </div>
+
+                <div class="row g-4">
+                    <!-- More products would go here -->
+                </div>
+
+                <div class="text-center mt-5">
+                    <a href="shop.html" class="btn btn-outline-primary btn-lg">Shop All</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="section bg-secondary">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Testimonials</span>
+                    <h2 class="section-title">What Customers Say</h2>
+                    <p class="section-description">Read what our satisfied customers have to say.</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="testimonial-card">
+                            <div class="testimonial-rating">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="currentColor">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                    </polygon>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="currentColor">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                    </polygon>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="currentColor">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                    </polygon>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="currentColor">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                    </polygon>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="currentColor">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                    </polygon>
+                                </svg>
+                            </div>
+                            <p class="testimonial-text">"Amazing quality and fast shipping! The products exceeded my
+                                expectations. Will definitely shop here again."</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">
+                                    <img loading="lazy" src="assets/images/img_2.webp" alt="Sarah Johnson">
+                                </div>
+                                <div class="testimonial-info">
+                                    <h5>Sarah Johnson</h5>
+                                    <span>Verified Buyer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="testimonial-card">
+                            <div class="testimonial-rating">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="currentColor">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                    </polygon>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="currentColor">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                    </polygon>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="currentColor">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                    </polygon>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="currentColor">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                    </polygon>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="currentColor">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                    </polygon>
+                                </svg>
+                            </div>
+                            <p class="testimonial-text">"Great customer service and the products are exactly as
+                                described. Very happy with my purchase!"</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">
+                                    <img loading="lazy" src="assets/images/img_3.webp" alt="Michael Chen">
+                                </div>
+                                <div class="testimonial-info">
+                                    <h5>Michael Chen</h5>
+                                    <span>Verified Buyer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="testimonial-card">
+                            <div class="testimonial-rating">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="currentColor">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                    </polygon>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="currentColor">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                    </polygon>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="currentColor">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                    </polygon>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="currentColor">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                    </polygon>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="currentColor">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                    </polygon>
+                                </svg>
+                            </div>
+                            <p class="testimonial-text">"The best online shopping experience I've ever had. Products are
+                                high quality and delivery was fast!"</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">
+                                    <img loading="lazy" src="assets/images/img_1.webp" alt="Emma Wilson">
+                                </div>
+                                <div class="testimonial-info">
+                                    <h5>Emma Wilson</h5>
+                                    <span>Verified Buyer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Latest News</span>
+                    <h2 class="section-title">From Our Blog</h2>
+                    <p class="section-description">Stay updated with the latest fashion trends and tips.</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <article class="blog-card">
+                            <div class="blog-card-image">
+                                <img loading="lazy" src="assets/images/img_17.webp" alt="Fashion Trends 2026">
+                                <span class="blog-card-category">Trends</span>
+                            </div>
+                            <div class="blog-card-content">
+                                <div class="blog-card-meta">
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                            <line x1="16" y1="2" x2="16" y2="6"></line>
+                                            <line x1="8" y1="2" x2="8" y2="6"></line>
+                                            <line x1="3" y1="10" x2="21" y2="10"></line>
+                                        </svg>
+                                        Feb 25, 2026
+                                    </span>
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                            <circle cx="9" cy="7" r="4"></circle>
+                                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                        </svg>
+                                        5 Comments
+                                    </span>
+                                </div>
+                                <h3 class="blog-card-title"><a href="blog-single.html">Fashion Trends to Watch in
+                                        2026</a></h3>
+                                <p class="blog-card-excerpt">Discover the latest fashion trends that will dominate this
+                                    year. From colors to styles...</p>
+                                <a href="blog-single.html" class="blog-card-link">
+                                    Read More
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2">
+                                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        <polyline points="12 5 19 12 12 19"></polyline>
+                                    </svg>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-4">
+                        <article class="blog-card">
+                            <div class="blog-card-image">
+                                <img loading="lazy" src="assets/images/img_32.webp" alt="Style Guide">
+                                <span class="blog-card-category">Style</span>
+                            </div>
+                            <div class="blog-card-content">
+                                <div class="blog-card-meta">
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                            <line x1="16" y1="2" x2="16" y2="6"></line>
+                                            <line x1="8" y1="2" x2="8" y2="6"></line>
+                                            <line x1="3" y1="10" x2="21" y2="10"></line>
+                                        </svg>
+                                        Feb 20, 2026
+                                    </span>
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                            <circle cx="9" cy="7" r="4"></circle>
+                                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                        </svg>
+                                        8 Comments
+                                    </span>
+                                </div>
+                                <h3 class="blog-card-title"><a href="blog-single.html">How to Build a Capsule
+                                        Wardrobe</a></h3>
+                                <p class="blog-card-excerpt">Learn how to create a versatile capsule wardrobe with
+                                    essential pieces that mix and match...</p>
+                                <a href="blog-single.html" class="blog-card-link">
+                                    Read More
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2">
+                                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        <polyline points="12 5 19 12 12 19"></polyline>
+                                    </svg>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-4">
+                        <article class="blog-card">
+                            <div class="blog-card-image">
+                                <img loading="lazy" src="assets/images/img_13.webp" alt="Shopping Tips">
+                                <span class="blog-card-category">Tips</span>
+                            </div>
+                            <div class="blog-card-content">
+                                <div class="blog-card-meta">
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                            <line x1="16" y1="2" x2="16" y2="6"></line>
+                                            <line x1="8" y1="2" x2="8" y2="6"></line>
+                                            <line x1="3" y1="10" x2="21" y2="10"></line>
+                                        </svg>
+                                        Feb 15, 2026
+                                    </span>
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                            <circle cx="9" cy="7" r="4"></circle>
+                                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                        </svg>
+                                        3 Comments
+                                    </span>
+                                </div>
+                                <h3 class="blog-card-title"><a href="blog-single.html">Smart Shopping Tips for Every
+                                        Budget</a></h3>
+                                <p class="blog-card-excerpt">Get the most out of your shopping experience with these
+                                    smart tips and tricks...</p>
+                                <a href="blog-single.html" class="blog-card-link">
+                                    Read More
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2">
+                                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        <polyline points="12 5 19 12 12 19"></polyline>
+                                    </svg>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Instagram Feed -->
+        <section class="section pt-0">
+            <div class="container-fluid px-0">
+                <div class="section-header">
+                    <span class="section-subtitle">Follow Us</span>
+                    <h2 class="section-title">@shopmax</h2>
+                    <p class="section-description">Follow us on Instagram for the latest updates and inspiration.</p>
+                </div>
+
+                <div class="instagram-feed">
+                    <div class="instagram-item">
+                        <img loading="lazy" src="assets/images/img_29.webp" alt="Instagram">
+                        <div class="instagram-overlay">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="instagram-item">
+                        <img loading="lazy" src="assets/images/img_30.webp" alt="Instagram">
+                        <div class="instagram-overlay">
+                            <svg xmlns="http://www2000/svg" width="24" height="24" .w3.org/ viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="instagram-item">
+                        <img loading="lazy" src="assets/images/img_24.webp" alt="Instagram">
+                        <div class="instagram-overlay">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="instagram-item">
+                        <img loading="lazy" src="assets/images/img_28.webp" alt="Instagram">
+                        <div class="instagram-overlay">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="instagram-item">
+                        <img loading="lazy" src="assets/images/img_31.webp" alt="Instagram">
+                        <div class="instagram-overlay">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="instagram-item">
+                        <img loading="lazy" src="assets/images/img_34.webp" alt="Instagram">
+                        <div class="instagram-overlay">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter-section">
+            <div class="container">
+                <div class="newsletter-content">
+                    <div class="newsletter-text">
+                        <h3>Subscribe to Our Newsletter</h3>
+                        <p>Get the latest updates on new products and upcoming sales.</p>
+                    </div>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email address" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="index.html" class="logo">
+                            <span class="logo-text">Shop<span>Max</span></span>
+                        </a>
+                        <p class="footer-description">Your one-stop destination for premium fashion and lifestyle
+                            products. Quality meets style.</p>
+                        <div class="footer-social">
+                            <a href="#" aria-label="Facebook">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="currentColor">
+                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                                </svg>
+                            </a>
+                            <a href="#" aria-label="Twitter">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="currentColor">
+                                    <path
+                                        d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
+                                    </path>
+                                </svg>
+                            </a>
+                            <a href="#" aria-label="Instagram">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                </svg>
+                            </a>
+                            <a href="#" aria-label="Pinterest">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="currentColor">
+                                    <path
+                                        d="M12 2C6.48 2 2 6.48 2 12c0 4.25 2.67 7.88 6.42 9.31-.09-.78-.17-1.98.04-2.83.18-.77 1.2-5.08 1.2-5.08s-.31-.61-.31-1.51c0-1.42.82-2.48 1.85-2.48.87 0 1.29.65 1.29 1.44 0 .88-.56 2.19-.85 3.4-.24 1.02.51 1.85 1.52 1.85 1.82 0 3.22-1.92 3.22-4.69 0-2.45-1.76-4.17-4.28-4.17-2.91 0-4.62 2.18-4.62 4.44 0 .88.34 1.82.76 2.33.08.1.1.19.07.29-.08.31-.25 1.02-.29 1.16-.05.19-.16.23-.36.14-1.35-.63-2.19-2.6-2.19-4.19 0-3.41 2.48-6.54 7.15-6.54 3.75 0 6.67 2.68 6.67 6.25 0 3.73-2.35 6.73-5.61 6.73-1.1 0-2.13-.57-2.48-1.24l-.68 2.58c-.24.94-.9 2.12-1.34 2.84 1.01.31 2.08.48 3.19.48 5.52 0 10-4.48 10-10S17.52 2 12 2z">
+                                    </path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4 class="footer-title">Shop</h4>
+                        <ul class="footer-links">
+                            <li><a href="shop.html">New Arrivals</a></li>
+                            <li><a href="shop.html">Best Sellers</a></li>
+                            <li><a href="shop.html">Sale</a></li>
+                            <li><a href="shop.html">Women</a></li>
+                            <li><a href="shop.html">Men</a></li>
+                            <li><a href="shop.html">Accessories</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4 class="footer-title">Help</h4>
+                        <ul class="footer-links">
+                            <li><a href="faq.html">FAQ</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                            <li><a href="#">Shipping Info</a></li>
+                            <li><a href="#">Returns</a></li>
+                            <li><a href="#">Size Guide</a></li>
+                            <li><a href="#">Track Order</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4 class="footer-title">Company</h4>
+                        <ul class="footer-links">
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Press</a></li>
+                            <li><a href="#">Affiliates</a></li>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Sustainability</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4 class="footer-title">Contact</h4>
+                        <div class="footer-contact-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span>123 Fashion Street, New York, NY 10001</span>
+                        </div>
+                        <div class="footer-contact-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                </path>
+                            </svg>
+                            <span>+1 (234) 567-890</span>
+                        </div>
+                        <div class="footer-contact-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <span>support@shopmax.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p class="footer-copyright">&copy; 2026 ShopMax. All rights reserved.</p>
+                    <div class="footer-payments">
+                        <span class="payment-icon">VISA</span>
+                        <span class="payment-icon">MASTER</span>
+                        <span class="payment-icon">AMEX</span>
+                        <span class="payment-icon">PAYPAL</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-to-top" aria-label="Scroll to top">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <!-- Color Switcher Panel -->
+    <div class="color-switcher">
+        <button class="color-switcher-toggle" aria-label="Toggle color switcher">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="3"></circle>
+                <path
+                    d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z">
+                </path>
+            </svg>
+        </button>
+        <div class="color-switcher-panel">
+            <h4 class="color-switcher-title">Color Schemes</h4>
+            <div class="color-switcher-colors">
+                <button class="color-switcher-color active" data-color="blue"
+                    style="background-color: #2563eb;"></button>
+                <button class="color-switcher-color" data-color="purple" style="background-color: #7c3aed;"></button>
+                <button class="color-switcher-color" data-color="green" style="background-color: #059669;"></button>
+                <button class="color-switcher-color" data-color="red" style="background-color: #dc2626;"></button>
+                <button class="color-switcher-color" data-color="orange" style="background-color: #ea580c;"></button>
+                <button class="color-switcher-color" data-color="pink" style="background-color: #db2777;"></button>
+                <button class="color-switcher-color" data-color="teal" style="background-color: #0d9488;"></button>
+                <button class="color-switcher-color" data-color="indigo" style="background-color: #4f46e5;"></button>
+            </div>
+
+            <div class="color-switcher-divider"></div>
+
+            <div class="dark-mode-toggle">
+                <span>Dark Mode</span>
+                <button class="dark-mode-switch"></button>
+            </div>
+
+            <div class="color-switcher-divider"></div>
+
+            <div class="rtl-toggle">
+                <span>RTL Support</span>
+                <button class="dark-mode-switch rtl-switch"></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Menu Backdrop -->
+    <div class="mobile-menu-backdrop"></div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-header">
+            <a href="index.html" class="logo">
+                <span class="logo-text">Shop<span>Max</span></span>
+            </a>
+            <button class="mobile-menu-close" aria-label="Close menu">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        <div class="mobile-menu-body">
+            <ul class="mobile-nav">
+                <li class="mobile-nav-item">
+                    <a href="#" class="mobile-nav-link" data-submenu>
+                        Home
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </a>
+                    <div class="mobile-submenu">
+                        <a href="index.html">Home</a>
+                        <a href="index-2.html">Home 2</a>
+                        <a href="index-3.html">Home 3</a>
+
+                    </div>
+                </li>
+                <li class="mobile-nav-item">
+                    <a href="shop.html" class="mobile-nav-link">Shop</a>
+                </li>
+                <li class="mobile-nav-item">
+                    <a href="product.html" class="mobile-nav-link">Products</a>
+                </li>
+                <li class="mobile-nav-item">
+                    <a href="#" class="mobile-nav-link" data-submenu>
+                        Pages
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </a>
+                    <div class="mobile-submenu">
+                        <a href="about.html">About Us</a>
+                        <a href="contact.html">Contact</a>
+                        <a href="faq.html">FAQ</a>
+                        <a href="cart.html">Cart</a>
+                        <a href="login.html">Login</a>
+                        <a href="register.html">Register</a>
+                        <a href="404.html">404</a>
+                    </div>
+                </li>
+                <li class="mobile-nav-item">
+                    <a href="blog-grid.html" class="mobile-nav-link">Blog</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Cart Offcanvas -->
+    <div class="offcanvas-backdrop"></div>
+    <div id="cartOffcanvas" class="offcanvas offcanvas-end">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title">Shopping Cart (2)</h5>
+            <button class="offcanvas-close" aria-label="Close">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="offcanvas-products">
+                <div class="offcanvas-product">
+                    <img loading="lazy" src="assets/images/img_31.webp" alt="Product">
+                    <div class="offcanvas-product-info">
+                        <h4><a href="product.html">Classic White Sneakers</a></h4>
+                        <p>Size: US 9</p>
+                        <div class="offcanvas-product-price"><span class="price">$129.00</span><span
+                                class="quantity">x1</span></div>
+                    </div>
+                    <button class="offcanvas-product-remove" aria-label="Remove"><svg xmlns="http://www.w3.org/2000/svg"
+                            width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                        </svg></button>
+                </div>
+                <div class="offcanvas-product">
+                    <img loading="lazy" src="assets/images/img_21.webp" alt="Product">
+                    <div class="offcanvas-product-info">
+                        <h4><a href="product.html">Premium Red Sneakers</a></h4>
+                        <p>Size: US 10</p>
+                        <div class="offcanvas-product-price"><span class="price">$89.00</span><span
+                                class="quantity">x2</span></div>
+                    </div>
+                    <button class="offcanvas-product-remove" aria-label="Remove"><svg xmlns="http://www.w3.org/2000/svg"
+                            width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                        </svg></button>
+                </div>
+            </div>
+            <div class="offcanvas-footer">
+                <div class="offcanvas-subtotal"><span>Subtotal</span><strong>$307.00</strong></div>
+                <a href="cart.html" class="btn btn-primary w-100 mb-2">View Cart</a>
+                <a href="checkout.html" class="btn btn-outline w-100">Checkout</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Wishlist Offcanvas -->
+    <div id="wishlistOffcanvas" class="offcanvas offcanvas-end">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title">Wishlist (3)</h5>
+            <button class="offcanvas-close" aria-label="Close">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="offcanvas-products">
+                <div class="offcanvas-product">
+                    <img loading="lazy" src="assets/images/img_34.webp" alt="Product">
+                    <div class="offcanvas-product-info">
+                        <h4><a href="product.html">Wireless Headphones</a></h4>
+                        <p>Audio</p>
+                        <div class="offcanvas-product-price"><span class="price">$299.00</span></div>
+                    </div>
+                    <button class="offcanvas-product-remove" aria-label="Remove"><svg xmlns="http://www.w3.org/2000/svg"
+                            width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                        </svg></button>
+                </div>
+                <div class="offcanvas-product">
+                    <img loading="lazy" src="assets/images/img_37.webp" alt="Product">
+                    <div class="offcanvas-product-info">
+                        <h4><a href="product.html">Smart Watch Pro</a></h4>
+                        <p>Wearables</p>
+                        <div class="offcanvas-product-price"><span class="price">$199.00</span></div>
+                    </div>
+                    <button class="offcanvas-product-remove" aria-label="Remove"><svg xmlns="http://www.w3.org/2000/svg"
+                            width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                        </svg></button>
+                </div>
+                <div class="offcanvas-product">
+                    <img loading="lazy" src="assets/images/img_38.webp" alt="Product">
+                    <div class="offcanvas-product-info">
+                        <h4><a href="product.html">Modern Sofa Set</a></h4>
+                        <p>Furniture</p>
+                        <div class="offcanvas-product-price"><span class="price">$1,299.00</span></div>
+                    </div>
+                    <button class="offcanvas-product-remove" aria-label="Remove"><svg xmlns="http://www.w3.org/2000/svg"
+                            width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                        </svg></button>
+                </div>
+            </div>
+            <div class="offcanvas-footer"><a href="shop.html" class="btn btn-primary w-100">View All Wishlist</a></div>
+        </div>
+    </div>
+
+    <!-- Quick View Modal -->
+    <div id="quickViewModal" class="modal">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <button class="modal-close" aria-label="Close"></button>
+                <div class="quick-view-content">
+                    <!-- Content would be populated dynamically -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Backdrop -->
+    <div class="modal-backdrop"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
